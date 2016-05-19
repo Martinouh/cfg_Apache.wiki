@@ -50,3 +50,21 @@ _La notion d'hôtes Virtuels (Virtual Hosts) permets de gérer simultanément pl
 **Dans ces dossiers se trouvent les fichiers web correspondant à chaque site web.**
 
 ![Fichiers Web](http://i.imgur.com/8sCehEw.png)
+
+
+
+### Maintenance : 
+
+Arrêter le container : 
+
+> docker stop apache
+
+Fonctione avec le --name du container
+
+Supprimer le container arrêté : 
+
+> docker rm apache
+
+Accèder au container en mode console : 
+
+> docker exec -it apache bash 
